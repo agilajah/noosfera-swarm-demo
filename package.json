@@ -1,0 +1,12 @@
+{
+  "name": "noosfera-swarm-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Run Letta-style Dynamic Workflow (/fork) and Message Board ($0/hr pause/wake) agent swarms on Noosfera Firecracker microVMs.",
+  "scripts": {
+    "workflow": "bun src/dynamic-workflow.ts",
+    "board": "bun src/message-board.ts"
+  },
+  "license": "MIT"
+}
